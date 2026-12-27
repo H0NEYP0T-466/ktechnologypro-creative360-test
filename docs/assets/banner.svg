@@ -1,8 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc"><title id="title">Creative 360 Pro — Digital Marketing Agency Website</title><desc id="desc">Original editorial collage inspired by the project's dark agency site and service-card UI: SEO, Ads, Web Design, Social Media. Not a live screenshot or performance claim.</desc><defs><linearGradient id="pink" x2="1" y2="1"><stop stop-color="#c527f0"/><stop offset="1" stop-color="#ff6b9c"/></linearGradient><linearGradient id="orb" x2="1" y2="1"><stop stop-color="#f5c5ff"/><stop offset=".55" stop-color="#a645ce"/><stop offset="1" stop-color="#3f245d"/></linearGradient></defs>
-<rect width="1200" height="360" rx="16" fill="#0d0c15"/><path d="M0 300Q300 100 563 220T1200 115V360H0Z" fill="#29173e"/><circle cx="1045" cy="130" r="145" fill="none" stroke="#f282c3" stroke-width="2" opacity=".45"/><circle cx="1045" cy="130" r="119" fill="url(#orb)" opacity=".8"/><path d="M899 181C970 104 1126 64 1184 118S1121 264 985 232" stroke="#f9c6f0" fill="none" stroke-width="3" opacity=".65"/>
-<g font-family="Arial,sans-serif"><text x="46" y="62" fill="#f6d7ff" font-size="20" letter-spacing="4">DIGITAL AGENCY WEBSITE</text><text x="43" y="139" font-size="72" font-weight="900" fill="#fff">Creative</text><text x="43" y="220" font-size="88" font-weight="900" fill="url(#pink)">360 Pro</text><text x="47" y="270" font-size="27" fill="#ead5f3">An original React agency site</text>
-<g transform="translate(522 75) rotate(-6 170 45)"><rect width="268" height="90" rx="17" fill="#1e1932" stroke="#a36fe3" stroke-width="2"/><circle cx="43" cy="45" r="24" fill="#6334a7"/><circle cx="39" cy="40" r="10" fill="none" stroke="#fff" stroke-width="3"/><path d="M46 47l12 12" stroke="#fff" stroke-width="4"/><text x="81" y="54" font-size="28" font-weight="bold" fill="#fff">SEO</text></g>
-<g transform="translate(740 132) rotate(4 132 45)"><rect width="260" height="88" rx="16" fill="#291b37" stroke="#f78cb5" stroke-width="2"/><circle cx="42" cy="44" r="23" fill="#b3378b"/><path d="M29 40l24-10v28L29 48zM36 50l4 13" stroke="#fff" stroke-width="3" fill="none"/><text x="82" y="54" fill="#fff" font-size="25" font-weight="bold">Google Ads</text></g>
-<g transform="translate(520 186) rotate(4 135 45)"><rect width="315" height="87" rx="16" fill="#211d38" stroke="#a36fe3" stroke-width="2"/><circle cx="42" cy="44" r="23" fill="#663eaa"/><path d="m39 33-11 11 11 11m8-22 11 11-11 11" stroke="#fff" stroke-width="3" fill="none"/><text x="80" y="55" fill="#fff" font-size="25" font-weight="bold">Web Design</text></g>
-<g transform="translate(825 242) rotate(-4 135 40)"><rect width="320" height="80" rx="16" fill="#301d3e" stroke="#f78cb5" stroke-width="2"/><circle cx="40" cy="40" r="21" fill="#b3378b"/><circle cx="30" cy="40" r="4" fill="#fff"/><circle cx="47" cy="30" r="4" fill="#fff"/><circle cx="47" cy="50" r="4" fill="#fff"/><path d="m30 40 17-10m-17 10 17 10" stroke="#fff" stroke-width="2"/><text x="76" y="48" fill="#fff" font-size="25" font-weight="bold">Social Media</text></g>
-<text x="47" y="326" fill="#d6adc8" font-size="18">Service-card illustration · not a live screenshot</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Creative360</title><desc id="d">A playful, three-dimensional abstract orbital sculpture celebrates creative design.</desc>
+<defs>
+<linearGradient id="wall" x2="1" y2="1"><stop stop-color="#fff1e8"/><stop offset="1" stop-color="#f1d4ef"/></linearGradient>
+<linearGradient id="orb" x2=".75" y2="1"><stop stop-color="#ffbd69"/><stop offset=".5" stop-color="#ef646c"/><stop offset="1" stop-color="#993882"/></linearGradient>
+<linearGradient id="ring" x2="1" y2=".7"><stop stop-color="#a071df"/><stop offset=".4" stop-color="#f2a5c9"/><stop offset="1" stop-color="#7352b6"/></linearGradient>
+<radialGradient id="sphere" cx=".27" cy=".18" r=".85"><stop stop-color="#fff4c7"/><stop offset=".3" stop-color="#ffb46d"/><stop offset="1" stop-color="#b43e73"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="26" fill="url(#wall)"/>
+<g transform="translate(865 147)">
+<ellipse cy="121" rx="190" ry="12" fill="#7f4c90" opacity=".12"/>
+<g transform="rotate(-26)"><ellipse rx="213" ry="73" fill="none" stroke="#8e60ba" stroke-width="20"/><ellipse rx="213" ry="73" fill="none" stroke="url(#ring)" stroke-width="13"/></g>
+<circle r="93" fill="url(#sphere)" stroke="#fff1bd" stroke-width="2"/>
+<path d="M-75-51C-10-109 91-43 91 29C61 6 24 26-6 53C-27 77-57 71-79 50C-48 40-45 7-75-51Z" fill="url(#orb)" opacity=".8"/>
+<path d="M-210 83C-137 129 74 72 188-50" fill="none" stroke="#6e4a9b" stroke-width="22" stroke-linecap="round"/><path d="M-210 83C-137 129 74 72 188-50" fill="none" stroke="url(#ring)" stroke-width="14" stroke-linecap="round"/>
+<circle cx="102" cy="-91" r="18" fill="url(#sphere)"/><circle cx="-176" cy="-42" r="11" fill="#b183db"/>
+</g>
+<g font-family="Georgia,serif" fill="#38243d"><text x="68" y="152" font-size="108" letter-spacing="-6" font-weight="bold">Creative<tspan fill="#9b467b">360</tspan></text></g>
+<text x="75" y="213" font-family="Arial,sans-serif" font-size="26" fill="#765069">A creative agency portfolio.</text>
+</svg>
