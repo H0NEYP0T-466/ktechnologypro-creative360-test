@@ -1,4 +1,6 @@
-<h1 align="center">Creative 360 Pro — Digital Marketing Agency Website</h1>
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Creative 360 Pro — Digital marketing agency website">
+</h1>
 
 <p align="center">
 
@@ -290,4 +292,4 @@ We are committed to providing a welcoming and inclusive experience. Please read 
 
 ---
 
-<p align="center">Made with ❤️ by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
+<p align="center">Made with 💜 by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
